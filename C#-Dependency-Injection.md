@@ -12,3 +12,5 @@
 * Ambient Context
 * Service Locator
 
+### Dependency Injection Containers
+These are most popular dependency injection container - Autofac, Ninject, Unity, Castle Windsor, Spring.NET
