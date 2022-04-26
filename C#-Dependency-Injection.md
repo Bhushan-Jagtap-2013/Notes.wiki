@@ -14,3 +14,8 @@
 
 ### Dependency Injection Containers
 These are most popular dependency injection container - Autofac, Ninject, Unity, Castle Windsor, Spring.NET
+
+### Problem with tight coupling
+* Compile time reference
+* Lifetime responsibility
+* Which data access technology to use
